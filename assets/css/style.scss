@@ -18,3 +18,39 @@ body {
 a {
   color: #58a6ff;
 }
+
+.site-header {
+  max-width: 1012px;
+  margin: 0 auto;
+  padding: 24px 16px 0;
+  border-bottom: 1px solid #30363d;
+}
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 48px;
+}
+.site-brand:hover { text-decoration: none; }
+.site-brand img { height: 90px; }
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 20px 0;
+}
+.site-nav a {
+  padding: 6px 14px;
+  border-radius: 4px;
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.site-nav a:hover,
+.site-nav a.active {
+  background-color: #1f6f6f;
+  text-decoration: none;
+}
