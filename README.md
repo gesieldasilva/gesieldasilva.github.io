@@ -1,23 +1,9 @@
-# Gesiel da Silva
+I am a Brazilian philosopher, holding a PhD in logic from the Centre for Logic, Epistemology, and the History of Science, [UNICAMP](https://unicamp.br/en/). I am finishing a second PhD dissertation in philosophy of science at the [University of Missouri](https://philosophy.missouri.edu/) to be defended in Spring 2027, while working as a Graduate Instructor for the Department of Philosophy.
 
-## About me
+My main research project investigates the logic and epistemology of explanations, engaging with a wide range of formal tools, including probability theory, mathematical modeling, and computer simulations, while engaging with problems in formal epistemology, philosophy of science, and explainable artificial intelligence. I also develop work on the epistemic risks of automated decisions and on the rationality of religious belief, including a forthcoming wide-audience book.
 
-I am a Brazilian philosopher pursuing a PhD in Philosophy of Science at the University of Missouri and a PhD in Logic at Unicamp. I hold a BSc in Physics and two Master’s degrees in Philosophy (Unicamp, 2020; University of Missouri, 2024). Currently, I work as a Teaching Assistant and Graduate Instructor for the Department of Philosophy of the University of Missouri, teaching introductory courses in Logic and Philosophy.
+When I am not working, I enjoy watching and playing football (a.k.a. “soccer”), reading books (I like Brazilian and Portuguese literature, theology, and fantasy novels), playing open-world RPG or RTS games, playing guitar, baking bread, and spending time with my lovely wife Gabriellen.
 
-My ongoing research focuses on formal characterizations of explanatory virtues. One of my main interests is in understanding the relationship between explanatory power, simplicity, and consilience, and how they contribute to in explanatory reasoning. I have recently presented my project at the PSA Conference and have four working papers on this topic. One of these papers employs an agent-based model to compare probabilistic measures of explanatory virtues to understand how each measure performs as a guide to inference.
+For additional info, you may check my [CV](https://drive.google.com/file/d/1dIXs8W_gasem0RB-qK4k-QdTSCNxw-Zs/view) or the overviews of my [research articles and books](https://gesielbdasilva.wordpress.com/research/) and my [teaching experience](https://gesielbdasilva.wordpress.com/teaching/). You may also find other information elsewhere on [PhilPeople](https://philpeople.org/profiles/gesiel-da-silva), the [MU Department of Philosophy website](https://philosophy.missouri.edu/people/da-silva), [Plataforma Lattes](http://lattes.cnpq.br/9083590993692789), [OrcID](https://orcid.org/my-orcid?orcid=0000-0003-4744-615X), and [Google Scholar](https://scholar.google.com/citations?user=6Cw9LZAAAAAJ).
 
-Previously, I did some work on formal logic and the problem of evil. Back then, I engaged with first-order modal systems to give an account of particular issues involving the charge of religious determinism to theism, as part of a larger project on formal tools in philosophy of religion. This research led to a number of published papers and helped me shape even more my appreciation for formal methods in philosophy, which was crucial to the steps I’m currently pursuing in my PhD research.
-
-I have recently written a popular-level book in Portuguese where I discuss how the philosophy of scientific explanation sheds light on important debates in the science and religion interface. The book is the result of a contest from a Templeton-funded project in my home country, and should be published in 2025. I have contributed to public conversations about science, religion, and philosophy in several ways over the years in Brazil, and I hope this book will be helpful in contributing to those debates even further.
-
-Besides work, I enjoy reading Brazilian and Portuguese literature, fantasy, and non-fiction books, watching travel channels, playing guitar, and spending time with my wife.
-
-For additional info, you can check my CV or the links below.
-
-PhilPeople profile: https://philpeople.org/profiles/gesiel-da-silva.
-
-My MU Department of Philosophy website: https://philosophy.missouri.edu/people/da-silva.
-
-CV Lattes: http://lattes.cnpq.br/9083590993692789
-
-OrcID: https://orcid.org/my-orcid?orcid=0000-0003-4744-615X
+I am not a mathematician, but just in case you’re wondering… my [Erdős number](https://en.wikipedia.org/wiki/Erd%C5%91s_number) is [6](https://mathscinet.ams.org/mathscinet/freetools/collab-dist?source=1388058&target=189017).
