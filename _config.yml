@@ -1,1 +1,12 @@
 title: Gesiel da Silva
+nav:
+  - title: Home
+    url: /
+  - title: Publications
+    url: /publications/
+  - title: Teaching
+    url: /teaching/
+  - title: CV
+    url: /cv/
+  - title: Contact
+    url: /contact/
