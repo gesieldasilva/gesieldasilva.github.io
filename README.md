@@ -1,4 +1,4 @@
-## Gesiel da Silva
+# Gesiel da Silva
 
 I am a Brazilian philosopher, holding a PhD in logic from the Centre for Logic, Epistemology, and the History of Science, [UNICAMP](https://unicamp.br/en/). I am finishing a second PhD dissertation in philosophy of science at the [University of Missouri](https://philosophy.missouri.edu/) to be defended in Spring 2027, while working as a Graduate Instructor for the Department of Philosophy.
 
